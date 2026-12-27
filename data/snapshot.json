@@ -1,0 +1,548 @@
+{
+  "synced_at": "2026-12-27T18:13:42Z",
+  "profile": {
+    "login": "nyverune",
+    "name": "Nyverune",
+    "bio": "Independent systems engineering · Open source · Security research.",
+    "public_repos": 6,
+    "followers": 0
+  },
+  "pipeline_project": {
+    "number": 1,
+    "title": "Nyverune - Projects Pipeline",
+    "description": "",
+    "url": "https://github.com/users/nyverune/projects/1",
+    "total_count": 24,
+    "stage_counts": {
+      "Idea": 17,
+      "Planned": 2,
+      "Experimental": 0,
+      "Development": 0,
+      "Beta": 0,
+      "Stable": 5,
+      "Maintenance": 0,
+      "ARCHIVED": 0
+    },
+    "items": [
+      {
+        "title": "Project Manager TUI",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Website",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Shared Crates",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "NyveruneOS",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Local Storage Designer",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Web Components",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Low-Level Language",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune ORM",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Web Framework",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Module 7",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Mobile",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Embodiment",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Minecraft Toolkit",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "NyRequest — Source-Aware API Client",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "NyControl — Remote Control & Approval Platform",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Development Browser",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Multi-Backend Application Framework",
+        "status": "Idea",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "NyScope",
+        "status": "Planned",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Theme — VS Code Theme",
+        "status": "Planned",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nysh",
+        "status": "Stable",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune TUI Framework",
+        "status": "Stable",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Corne",
+        "status": "Stable",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Brand",
+        "status": "Stable",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      },
+      {
+        "title": "Nyverune Neovim Configuration",
+        "status": "Stable",
+        "type": "DraftIssue",
+        "state": null,
+        "repo": null,
+        "url": null
+      }
+    ],
+    "source": "public-html"
+  },
+  "velocity_project": {
+    "number": 2,
+    "title": "Nyrui - Development",
+    "description": "Engineering roadmap and milestone tracker for Nyrui: a declarative, component-based TUI framework for Rust with fine-grained reactivity and dual TUI+CLI execution.",
+    "url": "https://github.com/users/nyverune/projects/2",
+    "total_count": 70,
+    "stage_counts": {
+      "BACKLOG": 0,
+      "BLOCKED": 0,
+      "READY": 0,
+      "IN PROGRESS": 0,
+      "IN REVIEW": 0,
+      "DONE": 70
+    },
+    "items": [
+      {
+        "title": "ISS-19.3 - task(workspace): add criterion reconciliation benchmarks and crate-level rustdoc guides",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/70"
+      },
+      {
+        "title": "ISS-19.2 - task(examples): build Nysh reference application (TUI + CLI SSH Identity Manager)",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/69"
+      },
+      {
+        "title": "ISS-19.1 - task(nyrui): create public nyrui facade crate with tui and cli Cargo features",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/68"
+      },
+      {
+        "title": "ISS-19 - task: create nyrui facade crate, build Nysh reference app, and add reconciliation benchmarks",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/67"
+      },
+      {
+        "title": "ISS-18.3 - task(widgets): implement CommandPalette fuzzy launcher integrated with Keymap and Actions",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/66"
+      },
+      {
+        "title": "ISS-18.2 - task(widgets): implement DataTable, VirtualList, Tabs, TreeView, and StatusBar widgets",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/65"
+      },
+      {
+        "title": "ISS-18.1 - task(widgets): implement TextInput, TextArea, Checkbox, RadioGroup, and Select widgets",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/64"
+      },
+      {
+        "title": "ISS-18 - task: create nyrui-widgets crate with standard primitive and composite widgets",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/63"
+      },
+      {
+        "title": "ISS-17.2 - task(core): implement FormState<T: Validate> and FieldState<V> bound to ValidationErrors",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/62"
+      },
+      {
+        "title": "ISS-17.1 - task(core): implement typed Router<R> with history stack, navigation guards, and keep_alive",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/61"
+      },
+      {
+        "title": "ISS-17 - task: implement typed Router<R> and FormState<T> integrated with Validate",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/60"
+      },
+      {
+        "title": "ISS-16.2 - task(core): implement modal focus trapping (trap_focus) and focus restoration on close",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/59"
+      },
+      {
+        "title": "ISS-16.1 - task(core): implement OverlayManager z-stacking, Clear rendering, and backdrop hit-test blocking",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/58"
+      },
+      {
+        "title": "ISS-16 - task: implement OverlayManager, modal z-stacking, and focus trapping",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/57"
+      },
+      {
+        "title": "ISS-15.2 - task(core): implement TOML theme deserialization and RGB-to-ANSI color degradation",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/56"
+      },
+      {
+        "title": "ISS-15.1 - task(core): implement Theme, SemanticPalette, ComponentStyles, and reactive theme context",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/55"
+      },
+      {
+        "title": "ISS-15 - task: implement semantic Theme token system, color fallback, and TOML deserialization",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/54"
+      },
+      {
+        "title": "ISS-14.2 - task(core): implement ctx.dispatch::<A>() on ComponentContext and m5_dual_cli_tui example",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/53"
+      },
+      {
+        "title": "ISS-14.1 - task(macros): implement #[action] procedural macro generating Action and CliAction",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/52"
+      },
+      {
+        "title": "ISS-14 - task: implement #[action] procedural macro and TUI ctx.dispatch::<A>() integration",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/51"
+      },
+      {
+        "title": "ISS-13.3 - task(cli): implement Application dual-mode bootstrapper with strict headless CLI isolation",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/50"
+      },
+      {
+        "title": "ISS-13.2 - task(cli): implement CliOutput formatters (Table, Plain, Json) and TTY detection",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/49"
+      },
+      {
+        "title": "ISS-13.1 - task(cli): implement CliAction trait and nested clap::Command tree assembly",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/48"
+      },
+      {
+        "title": "ISS-13 - task: implement headless CLI adapter crate (nyrui-cli) and CliOutput formatters",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/47"
+      },
+      {
+        "title": "ISS-12.2 - task(core): implement AppError taxonomy and deterministic ExitCode mapping",
+        "status": "DONE",
+        "type": "Issue",
+        "state": "closed",
+        "repo": "nyverune/nyrui",
+        "url": "https://github.com/nyverune/nyrui/issues/46"
+      }
+    ],
+    "source": "public-html"
+  },
+  "repos": [
+    {
+      "name": "nyverune",
+      "full_name": "nyverune/nyverune",
+      "html_url": "https://github.com/nyverune/nyverune",
+      "description": "My home page",
+      "language": "Multi",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license": null,
+      "pushed_at": "2026-12-27T17:59:38Z",
+      "archived": false,
+      "tags": [],
+      "latest_tag": null
+    },
+    {
+      "name": "nyrui",
+      "full_name": "nyverune/nyrui",
+      "html_url": "https://github.com/nyverune/nyrui",
+      "description": "A declarative, component-based TUI framework for Rust, built on Ratatui. Featuring a custom runtime, reactive state management, and extensible UI abstractions.",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-16T04:45:39Z",
+      "archived": false,
+      "tags": [
+        "v0.2.0",
+        "v0.1.0"
+      ],
+      "latest_tag": "v0.2.0"
+    },
+    {
+      "name": "dotfiles",
+      "full_name": "nyverune/dotfiles",
+      "html_url": "https://github.com/nyverune/dotfiles",
+      "description": "Configurations and setup scripts for Nyverune's Linux desktop environments",
+      "language": "QML",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license": null,
+      "pushed_at": "2026-12-23T23:19:20Z",
+      "archived": false,
+      "tags": [],
+      "latest_tag": null
+    },
+    {
+      "name": "brand",
+      "full_name": "nyverune/brand",
+      "html_url": "https://github.com/nyverune/brand",
+      "description": "The official visual identity repository of Nyverune, containing brand guidelines, logos, color palettes, typography, mascot artwork, and reusable design assets.",
+      "language": "Shell",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license": "MIT",
+      "pushed_at": "2026-11-19T05:44:28Z",
+      "archived": false,
+      "tags": [],
+      "latest_tag": null
+    },
+    {
+      "name": "nyverune-corne",
+      "full_name": "nyverune/nyverune-corne",
+      "html_url": "https://github.com/nyverune/nyverune-corne",
+      "description": "Personal QMK layouts and configurations for the Corne split keyboard, focused on ergonomics and productivity.",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "license": null,
+      "pushed_at": "2026-12-27T17:46:18Z",
+      "archived": false,
+      "tags": [
+        "v1.2.0",
+        "v1.1.0",
+        "v1.0.2",
+        "v1.0.1",
+        "v1.0.0"
+      ],
+      "latest_tag": "v1.2.0"
+    },
+    {
+      "name": "nysh",
+      "full_name": "nyverune/nysh",
+      "html_url": "https://github.com/nyverune/nysh",
+      "description": "SSH identity manager for GitHub, built for the terminal.",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-23T22:15:17Z",
+      "archived": false,
+      "tags": [
+        "v0.3.2",
+        "v0.3.1",
+        "v0.3.0",
+        "v0.2.1",
+        "v0.2.0",
+        "v0.1.0"
+      ],
+      "latest_tag": "v0.3.2"
+    }
+  ]
+}

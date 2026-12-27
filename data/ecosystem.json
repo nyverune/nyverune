@@ -1,0 +1,121 @@
+{
+  "username": "nyverune",
+  "pipeline_project_number": 1,
+  "velocity_project_number": 2,
+  "published_crates": ["nyrui", "nysh"],
+  "project_links": {
+    "Nysh": {
+      "repo": "nyverune/nysh",
+      "short_name": "Nysh",
+      "category": "Developer Tool",
+      "stack": "Rust · Nyrui · SSH",
+      "summary": "Dual-interface (TUI + CLI) SSH identity & Git repository manager."
+    },
+    "Nyverune TUI Framework": {
+      "repo": "nyverune/nyrui",
+      "short_name": "Nyrui",
+      "category": "Framework",
+      "stack": "Rust · Ratatui · Clap",
+      "summary": "Declarative, reactive TUI & headless CLI application framework."
+    },
+    "Nyverune Corne": {
+      "repo": "nyverune/nyverune-corne",
+      "short_name": "Nyverune Corne",
+      "category": "Hardware & Firmware",
+      "stack": "QMK · C · Python",
+      "summary": "Custom 42-key split keyboard firmware, combos, OLED & SVG diagrams."
+    },
+    "Nyverune Brand": {
+      "repo": "nyverune/brand",
+      "short_name": "Nyverune Brand",
+      "category": "Design System",
+      "stack": "SVG · Design Tokens",
+      "summary": "Official visual identity, 14 semantic color tokens, logos & guidelines."
+    },
+    "Nyverune Neovim Configuration": {
+      "repo": "nyverune/dotfiles",
+      "short_name": "Dotfiles & Neovim",
+      "category": "Desktop & Editor",
+      "stack": "Hyprland · QML · Lua",
+      "summary": "Minimalist Arch/Hyprland Wayland desktop, Quickshell & Neovim IDE."
+    },
+    "NyScope": {
+      "repo": null,
+      "short_name": "NyScope",
+      "category": "Developer Tool",
+      "stack": "Planned",
+      "summary": "Next-generation inspection & diagnostics tooling in the Nyverune ecosystem."
+    },
+    "Nyverune Theme — VS Code Theme": {
+      "repo": null,
+      "short_name": "Nyverune VS Code Theme",
+      "category": "Design System",
+      "stack": "Planned",
+      "summary": "Official Nyverune obsidian & neon-violet syntax theme for VS Code."
+    }
+  },
+  "repo_metadata": {
+    "nyrui": {
+      "category": "TUI / CLI Framework",
+      "stack": "Rust (Edition 2024)",
+      "license": "MIT / Apache-2.0",
+      "crate": "https://crates.io/crates/nyrui",
+      "summary": "Declarative, component-based TUI & dual-interface (TUI + CLI) framework with generational arena & fine-grained signals."
+    },
+    "nysh": {
+      "category": "SSH & Git Tooling",
+      "stack": "Rust · Nyrui",
+      "license": "MIT",
+      "crate": "https://crates.io/crates/nysh",
+      "summary": "Dual-interface SSH identity & Git repository manager for multi-account workflows. Flagship Nyrui reference app."
+    },
+    "nyverune-corne": {
+      "category": "Firmware & Hardware",
+      "stack": "QMK · C · Python",
+      "license": "Open Source",
+      "crate": null,
+      "summary": "Custom 42-key Corne (crkbd) QMK firmware with 7 layers, Neovim LSP & Mouse layers, live WPM OLED, and generated SVG layouts."
+    },
+    "dotfiles": {
+      "category": "Desktop Environment",
+      "stack": "Hyprland · QML · Lua · Zsh",
+      "license": "Open Source",
+      "crate": null,
+      "summary": "GNU Stow-managed Arch Linux + Hyprland Wayland setup with Quickshell widgets, Neovim IDE, and dynamic Pywal theming."
+    },
+    "brand": {
+      "category": "Visual Identity",
+      "stack": "SVG · CSS · TOML · Lua",
+      "license": "MIT",
+      "crate": null,
+      "summary": "Canonical Diamond Rune emblem, 14 TrueColor & ANSI fallback tokens, badges, and UI component guidelines."
+    }
+  },
+  "idea_categories": {
+    "Systems & Languages": [
+      "NyveruneOS",
+      "Nyverune Low-Level Language",
+      "Nyverune Shared Crates",
+      "Module 7"
+    ],
+    "Developer Tools": [
+      "Project Manager TUI",
+      "NyRequest — Source-Aware API Client",
+      "NyControl — Remote Control & Approval Platform",
+      "Local Storage Designer",
+      "Nyverune Development Browser"
+    ],
+    "Web & Frameworks": [
+      "Nyverune Website",
+      "Nyverune Web Components",
+      "Nyverune Web Framework",
+      "Nyverune ORM",
+      "Multi-Backend Application Framework"
+    ],
+    "Platforms & Explorations": [
+      "Nyverune Mobile",
+      "Nyverune Embodiment",
+      "Nyverune Minecraft Toolkit"
+    ]
+  }
+}
