@@ -73,7 +73,7 @@ Every shipped repository is public, composable, and engineered for daily product
 | Repository | Category | Stack | Latest | Overview |
 | :--- | :--- | :--- | :---: | :--- |
 | [**`nyrui`**](https://github.com/nyverune/nyrui) ([crate](https://crates.io/crates/nyrui)) | TUI / CLI Framework | Rust (Edition 2024) | `v0.2.0` | Declarative, component-based TUI & dual-interface (TUI + CLI) framework with generational arena & fine-grained signals. |
-| [**`nysh`**](https://github.com/nyverune/nysh) ([crate](https://crates.io/crates/nysh)) | SSH & Git Tooling | Rust · Nyrui | `v0.3.2` | Dual-interface SSH identity & Git repository manager for multi-account workflows. Flagship Nyrui reference app. |
+| [**`nysh`**](https://github.com/nyverune/nysh) ([crate](https://crates.io/crates/nysh)) | SSH & Git Tooling | Rust · Nyrui | `v0.3.3` | Dual-interface SSH identity & Git repository manager for multi-account workflows. Flagship Nyrui reference app. |
 | [**`nyverune-corne`**](https://github.com/nyverune/nyverune-corne) | Firmware & Hardware | QMK · C · Python | `v1.2.0` | Custom 42-key Corne (crkbd) QMK firmware with 7 layers, Neovim LSP & Mouse layers, live WPM OLED, and generated SVG layouts. |
 | [**`dotfiles`**](https://github.com/nyverune/dotfiles) | Desktop Environment | Hyprland · QML · Lua · Zsh | `main` | GNU Stow-managed Arch Linux + Hyprland Wayland setup with Quickshell widgets, Neovim IDE, and dynamic Pywal theming. |
 | [**`brand`**](https://github.com/nyverune/brand) | Visual Identity | SVG · CSS · TOML · Lua | `main` | Canonical Diamond Rune emblem, 14 TrueColor & ANSI fallback tokens, badges, and UI component guidelines. |

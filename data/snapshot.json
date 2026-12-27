@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-27T18:13:42Z",
+  "synced_at": "2026-12-27T18:20:55Z",
   "profile": {
     "login": "nyverune",
     "name": "Nyverune",
@@ -443,12 +443,12 @@
       "full_name": "nyverune/nyverune",
       "html_url": "https://github.com/nyverune/nyverune",
       "description": "My home page",
-      "language": "Multi",
+      "language": "Python",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
-      "license": null,
-      "pushed_at": "2026-12-27T17:59:38Z",
+      "license": "MIT",
+      "pushed_at": "2026-12-27T18:20:36Z",
       "archived": false,
       "tags": [],
       "latest_tag": null
@@ -532,9 +532,10 @@
       "forks": 0,
       "open_issues": 0,
       "license": "MIT",
-      "pushed_at": "2026-12-23T22:15:17Z",
+      "pushed_at": "2026-12-27T18:15:58Z",
       "archived": false,
       "tags": [
+        "v0.3.3",
         "v0.3.2",
         "v0.3.1",
         "v0.3.0",
@@ -542,7 +543,7 @@
         "v0.2.0",
         "v0.1.0"
       ],
-      "latest_tag": "v0.3.2"
+      "latest_tag": "v0.3.3"
     }
   ]
 }
