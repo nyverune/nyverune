@@ -16,7 +16,7 @@
   <!-- Header Bar -->
   <text x="48" y="42" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#FF5CB8">▸</text>
   <text x="66" y="42" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#F6F0FC" letter-spacing="1.6">ECOSYSTEM KPIs</text>
-  <text x="1232" y="42" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="12" fill="#8B8297">synced 2026-12-28 · projects/1</text>
+  <text x="1232" y="42" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="12" fill="#8B8297">synced 2026-12-29 · projects/1</text>
   <line x1="48" y1="58" x2="1232" y2="58" stroke="#2E2242" stroke-width="1"/>
 
   <!-- Card 1: Shipped / Stable -->
