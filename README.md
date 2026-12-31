@@ -46,7 +46,7 @@ Tracked publicly on [**Nyverune — Projects Pipeline**](https://github.com/user
 
 | Project | Stage | Category | Focus |
 | :--- | :---: | :--- | :--- |
-| **NyScope** | `Planned` | Developer Tool | Next-generation inspection & diagnostics tooling in the Nyverune ecosystem. |
+| **NyScope** | `Experimental` | Developer Tool | Next-generation inspection & diagnostics tooling in the Nyverune ecosystem. |
 | **Nyverune Theme — VS Code Theme** | `Planned` | Design System | Official Nyverune obsidian & neon-violet syntax theme for VS Code. |
 
 <details>
@@ -72,11 +72,12 @@ Every shipped repository is public, composable, and engineered for daily product
 <!-- REPO_ECOSYSTEM:START -->
 | Repository | Category | Stack | Latest | Overview |
 | :--- | :--- | :--- | :---: | :--- |
-| [**`nyrui`**](https://github.com/nyverune/nyrui) ([crate](https://crates.io/crates/nyrui)) | TUI / CLI Framework | Rust (Edition 2024) | `v0.2.0` | Declarative, component-based TUI & dual-interface (TUI + CLI) framework with generational arena & fine-grained signals. |
-| [**`nysh`**](https://github.com/nyverune/nysh) ([crate](https://crates.io/crates/nysh)) | SSH & Git Tooling | Rust · Nyrui | `v0.3.3` | Dual-interface SSH identity & Git repository manager for multi-account workflows. Flagship Nyrui reference app. |
+| [**`nyrui`**](https://github.com/nyverune/nyrui) ([crate](https://crates.io/crates/nyrui)) | TUI / CLI Framework | Rust (Edition 2024) | `v0.3.1` | Declarative, component-based TUI & dual-interface (TUI + CLI) framework with generational arena & fine-grained signals. |
+| [**`nysh`**](https://github.com/nyverune/nysh) ([crate](https://crates.io/crates/nysh)) | SSH & Git Tooling | Rust · Nyrui | `v0.3.4` | Dual-interface SSH identity & Git repository manager for multi-account workflows. Flagship Nyrui reference app. |
 | [**`nyverune-corne`**](https://github.com/nyverune/nyverune-corne) | Firmware & Hardware | QMK · C · Python | `v1.2.0` | Custom 42-key Corne (crkbd) QMK firmware with 7 layers, Neovim LSP & Mouse layers, live WPM OLED, and generated SVG layouts. |
 | [**`dotfiles`**](https://github.com/nyverune/dotfiles) | Desktop Environment | Hyprland · QML · Lua · Zsh | `main` | GNU Stow-managed Arch Linux + Hyprland Wayland setup with Quickshell widgets, Neovim IDE, and dynamic Pywal theming. |
 | [**`brand`**](https://github.com/nyverune/brand) | Visual Identity | SVG · CSS · TOML · Lua | `main` | Canonical Diamond Rune emblem, 14 TrueColor & ANSI fallback tokens, badges, and UI component guidelines. |
+| [**`nyscope`**](https://github.com/nyverune/nyscope) | Open Source | Rust | `v0.1.3` | Open-source Nyverune project. |
 <!-- REPO_ECOSYSTEM:END -->
 
 ### How the Ecosystem Connects

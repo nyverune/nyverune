@@ -16,7 +16,7 @@
   <!-- Header Bar -->
   <text x="48" y="42" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#FF5CB8">▸</text>
   <text x="66" y="42" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#F6F0FC" letter-spacing="1.6">ECOSYSTEM KPIs</text>
-  <text x="1232" y="42" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="12" fill="#8B8297">synced 2026-12-30 · projects/1</text>
+  <text x="1232" y="42" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', SFMono-Regular, Menlo, monospace" font-size="12" fill="#8B8297">synced 2026-12-31 · projects/1</text>
   <line x1="48" y1="58" x2="1232" y2="58" stroke="#2E2242" stroke-width="1"/>
 
   <!-- Card 1: Shipped / Stable -->
@@ -40,11 +40,11 @@
     <text x="264" y="74" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#8B8297">+17 ideas</text>
     <rect x="20" y="96" width="244" height="8" rx="4" fill="#21182B"/>
     <g clip-path="url(#kpi-c2-bar-clip)">
-      <rect x="20" y="96" width="0" height="8" fill="#A855F7"/>
-      <rect x="20" y="96" width="20" height="8" fill="#72B7FF"/>
+      <rect x="20" y="96" width="10" height="8" fill="#A855F7"/>
+      <rect x="30" y="96" width="10" height="8" fill="#72B7FF"/>
       <rect x="40" y="96" width="224" height="8" fill="#4C3268" opacity="0.65"/>
     </g>
-    <text x="20" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#8B8297">0 active · 2 planned · 17 R&amp;D</text>
+    <text x="20" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#8B8297">1 active · 1 planned · 17 R&amp;D</text>
   </g>
 
   <!-- Card 3: Open-Source Footprint -->
@@ -52,8 +52,8 @@
     <rect width="284" height="148" rx="12" fill="#181224" stroke="#2E2242" stroke-width="1"/>
     <circle cx="24" cy="28" r="4" fill="#C084FC"/>
     <text x="36" y="32" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#8B8297" letter-spacing="1.1">OPEN-SOURCE RELEASES</text>
-    <text x="20" y="76" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="34" font-weight="700" fill="#F6F0FC">14<tspan dx="6" font-size="14" fill="#C084FC">tags</tspan></text>
-    <text x="264" y="74" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#8B8297">5 repos</text>
+    <text x="20" y="76" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="34" font-weight="700" fill="#F6F0FC">21<tspan dx="6" font-size="14" fill="#C084FC">tags</tspan></text>
+    <text x="264" y="74" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#8B8297">6 repos</text>
     <rect x="20" y="92" width="114" height="20" rx="5" fill="#21182B" stroke="#2E2242" stroke-width="1"/>
     <text x="77" y="106" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="10.5" fill="#C084FC">2 crates.io</text>
     <rect x="142" y="92" width="122" height="20" rx="5" fill="#21182B" stroke="#2E2242" stroke-width="1"/>
@@ -70,6 +70,6 @@
     <text x="264" y="74" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#A855F7">100%</text>
     <rect x="20" y="96" width="244" height="8" rx="4" fill="#21182B"/>
     <rect x="20" y="96" width="244" height="8" rx="4" fill="#A855F7"/>
-    <text x="20" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#8B8297">Latest: <tspan fill="#F6F0FC">nysh v0.3.3</tspan></text>
+    <text x="20" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#8B8297">Latest: <tspan fill="#F6F0FC">nyscope v0.1.3</tspan></text>
   </g>
 </svg>

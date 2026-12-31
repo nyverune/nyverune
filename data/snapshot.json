@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-30T13:48:05Z",
+  "synced_at": "2026-12-31T13:59:42Z",
   "profile": {
     "login": "nyverune",
     "name": "Nyverune",
     "bio": "Independent systems engineering · Open source · Security research.",
-    "public_repos": 6,
+    "public_repos": 7,
     "followers": 0
   },
   "pipeline_project": {
@@ -15,8 +15,8 @@
     "total_count": 24,
     "stage_counts": {
       "Idea": 17,
-      "Planned": 2,
-      "Experimental": 0,
+      "Planned": 1,
+      "Experimental": 1,
       "Development": 0,
       "Beta": 0,
       "Stable": 5,
@@ -161,7 +161,7 @@
         "url": null
       },
       {
-        "title": "NyScope",
+        "title": "Nyverune Theme — VS Code Theme",
         "status": "Planned",
         "type": "DraftIssue",
         "state": null,
@@ -169,8 +169,8 @@
         "url": null
       },
       {
-        "title": "Nyverune Theme — VS Code Theme",
-        "status": "Planned",
+        "title": "NyScope",
+        "status": "Experimental",
         "type": "DraftIssue",
         "state": null,
         "repo": null,
@@ -439,6 +439,26 @@
   },
   "repos": [
     {
+      "name": "nyscope",
+      "full_name": "nyverune/nyscope",
+      "html_url": "https://github.com/nyverune/nyscope",
+      "description": "",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-31T04:51:25Z",
+      "archived": false,
+      "tags": [
+        "v0.1.3",
+        "v0.1.2",
+        "v0.1.1",
+        "v0.1.0"
+      ],
+      "latest_tag": "v0.1.3"
+    },
+    {
       "name": "nyverune",
       "full_name": "nyverune/nyverune",
       "html_url": "https://github.com/nyverune/nyverune",
@@ -448,7 +468,7 @@
       "forks": 0,
       "open_issues": 0,
       "license": "MIT",
-      "pushed_at": "2026-12-29T14:40:48Z",
+      "pushed_at": "2026-12-30T13:48:06Z",
       "archived": false,
       "tags": [],
       "latest_tag": null
@@ -463,13 +483,15 @@
       "forks": 0,
       "open_issues": 0,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-16T04:45:39Z",
+      "pushed_at": "2026-12-31T03:49:19Z",
       "archived": false,
       "tags": [
+        "v0.3.1",
+        "v0.3.0",
         "v0.2.0",
         "v0.1.0"
       ],
-      "latest_tag": "v0.2.0"
+      "latest_tag": "v0.3.1"
     },
     {
       "name": "dotfiles",
@@ -481,7 +503,7 @@
       "forks": 0,
       "open_issues": 0,
       "license": null,
-      "pushed_at": "2026-12-29T21:01:24Z",
+      "pushed_at": "2026-12-31T02:12:23Z",
       "archived": false,
       "tags": [],
       "latest_tag": null
@@ -532,9 +554,10 @@
       "forks": 0,
       "open_issues": 0,
       "license": "MIT",
-      "pushed_at": "2026-12-27T18:15:58Z",
+      "pushed_at": "2026-12-31T02:35:42Z",
       "archived": false,
       "tags": [
+        "v0.3.4",
         "v0.3.3",
         "v0.3.2",
         "v0.3.1",
@@ -543,7 +566,7 @@
         "v0.2.0",
         "v0.1.0"
       ],
-      "latest_tag": "v0.3.3"
+      "latest_tag": "v0.3.4"
     }
   ]
 }
