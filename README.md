@@ -46,18 +46,19 @@ Tracked publicly on [**Nyverune — Projects Pipeline**](https://github.com/user
 
 | Project | Stage | Category | Focus |
 | :--- | :---: | :--- | :--- |
-| [**NyScope**](https://github.com/nyverune/nyscope) | `Experimental` | Developer Tool | Lightweight, configurable source code size & hotspot analyzer with Nyverune TUI and AI/CI-friendly CLI. |
 | **Nyverune Theme — VS Code Theme** | `Planned` | Design System | Official Nyverune obsidian & neon-violet syntax theme for VS Code. |
+| **Local Storage Designer** | `Planned` | Open Source | Tracked in the public Nyverune Projects Pipeline. |
+| **Nyverune Minecraft Toolkit** | `Planned` | Open Source | Tracked in the public Nyverune Projects Pipeline. |
 
 <details>
-<summary><strong>R&amp;D Horizon — 17 Open-Source Concepts in Backlog</strong> (click to expand)</summary>
+<summary><strong>R&amp;D Horizon — 15 Open-Source Concepts in Backlog</strong> (click to expand)</summary>
 
 | Track | Concepts |
 | :--- | :--- |
 | **Systems & Languages** | `NyveruneOS` · `Nyverune Low-Level Language` · `Nyverune Shared Crates` · `Module 7` |
-| **Developer Tools** | `Project Manager TUI` · `NyRequest — Source-Aware API Client` · `NyControl — Remote Control & Approval Platform` · `Local Storage Designer` · `Nyverune Development Browser` |
+| **Developer Tools** | `Project Manager TUI` · `NyRequest — Source-Aware API Client` · `NyControl — Remote Control & Approval Platform` · `Nyverune Development Browser` |
 | **Web & Frameworks** | `Nyverune Website` · `Nyverune Web Components` · `Nyverune Web Framework` · `Nyverune ORM` · `Multi-Backend Application Framework` |
-| **Platforms & Explorations** | `Nyverune Mobile` · `Nyverune Embodiment` · `Nyverune Minecraft Toolkit` |
+| **Platforms & Explorations** | `Nyverune Mobile` · `Nyverune Embodiment` |
 
 Tracked live on [**Nyverune — Projects Pipeline**](https://github.com/users/nyverune/projects/1).
 </details>
@@ -77,7 +78,7 @@ Every shipped repository is public, composable, and engineered for daily product
 | [**`nyverune-corne`**](https://github.com/nyverune/nyverune-corne) | Firmware & Hardware | QMK · C · Python | `v1.2.0` | Custom 42-key Corne (crkbd) QMK firmware with 7 layers, Neovim LSP & Mouse layers, live WPM OLED, and generated SVG layouts. |
 | [**`dotfiles`**](https://github.com/nyverune/dotfiles) | Desktop Environment | Hyprland · QML · Zsh | `main` | GNU Stow-managed Arch Linux + Hyprland Wayland setup with Quickshell widgets, dynamic Pywal theming, and automated `nyvim` deployment. |
 | [**`brand`**](https://github.com/nyverune/brand) | Visual Identity | SVG · CSS · TOML · Lua | `main` | Canonical Diamond Rune emblem, 14 TrueColor & ANSI fallback tokens, badges, and UI component guidelines. |
-| [**`nyscope`**](https://github.com/nyverune/nyscope) ([crate](https://crates.io/crates/nyscope)) | Code Analysis | Rust · Nyrui | `v0.1.3` | Lightweight, configurable source code size & hotspot analyzer with interactive TUI, CI gates, and token-efficient `--ai` digests. |
+| [**`nyscope`**](https://github.com/nyverune/nyscope) ([crate](https://crates.io/crates/nyscope)) | Code Analysis | Rust · Nyrui | `v0.2.0` | Lightweight, configurable source code size & hotspot analyzer with interactive TUI, CI gates, and token-efficient `--ai` digests. |
 | [**`nyvim`**](https://github.com/nyverune/nyvim) | AI-Native Editor | Neovim · Lua | `main` | Standalone AI-native Neovim distribution integrating Antigravity CLI (`agy`), `nyscope`, `nysh`, LazyGit, LSP & Pywal theming. |
 <!-- REPO_ECOSYSTEM:END -->
 

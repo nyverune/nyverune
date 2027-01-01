@@ -20,17 +20,16 @@
 
   <!-- Right Completion Pill -->
   <rect x="1032" y="23" width="200" height="26" rx="6" fill="#181224" stroke="#2E2242" stroke-width="1"/>
-  <text x="1132" y="40" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#75D6A3">5/24 SHIPPED · 20.8%</text>
+  <text x="1132" y="40" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" font-weight="700" fill="#75D6A3">6/24 SHIPPED · 25.0%</text>
 
   <line x1="48" y1="58" x2="1232" y2="58" stroke="#2E2242" stroke-width="1"/>
 
   <!-- Stacked Lifecycle Progress Bar -->
   <rect x="48" y="76" width="1184" height="16" rx="8" fill="#21182B"/>
   <g clip-path="url(#pipe-bar-clip)">
-    <rect x="48.0" y="76" width="246.7" height="16" fill="#75D6A3"/>
-    <rect x="294.7" y="76" width="49.3" height="16" fill="#C084FC"/>
-    <rect x="344.0" y="76" width="49.3" height="16" fill="#72B7FF"/>
-    <rect x="393.3" y="76" width="838.7" height="16" fill="#4C3268"/>
+    <rect x="48.0" y="76" width="296.0" height="16" fill="#75D6A3"/>
+    <rect x="344.0" y="76" width="148.0" height="16" fill="#72B7FF"/>
+    <rect x="492.0" y="76" width="740.0" height="16" fill="#4C3268"/>
   </g>
   <rect x="48" y="76" width="1184" height="16" rx="8" stroke="#2E2242" stroke-width="1"/>
 
@@ -41,9 +40,9 @@
     <circle cx="72" cy="156" r="4" fill="#75D6A3" opacity="1.0"/>
     <text x="86" y="160" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#F6F0FC">Stable</text>
     <rect x="206" y="151" width="250" height="8" rx="4" fill="#21182B"/>
-    <rect x="206" y="151" width="52" height="8" rx="4" fill="#75D6A3"/>
-    <text x="536" y="160" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#75D6A3">5</text>
-    <text x="602" y="160" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">20.8%</text>
+    <rect x="206" y="151" width="62" height="8" rx="4" fill="#75D6A3"/>
+    <text x="536" y="160" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#75D6A3">6</text>
+    <text x="602" y="160" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">25.0%</text>
     <circle cx="72" cy="180" r="4" fill="#FF5CB8" opacity="0.45"/>
     <text x="86" y="184" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#8B8297">Maintenance</text>
     <rect x="206" y="175" width="250" height="8" rx="4" fill="#21182B"/>
@@ -62,24 +61,24 @@
     <rect x="206" y="223" width="0" height="8" rx="4" fill="#A855F7"/>
     <text x="536" y="232" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#8B8297">0</text>
     <text x="602" y="232" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297"> 0.0%</text>
-    <circle cx="72" cy="252" r="4" fill="#C084FC" opacity="1.0"/>
-    <text x="86" y="256" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#F6F0FC">Experimental</text>
+    <circle cx="72" cy="252" r="4" fill="#C084FC" opacity="0.45"/>
+    <text x="86" y="256" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#8B8297">Experimental</text>
     <rect x="206" y="247" width="250" height="8" rx="4" fill="#21182B"/>
-    <rect x="206" y="247" width="10" height="8" rx="4" fill="#C084FC"/>
-    <text x="536" y="256" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#C084FC">1</text>
-    <text x="602" y="256" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297"> 4.2%</text>
+    <rect x="206" y="247" width="0" height="8" rx="4" fill="#C084FC"/>
+    <text x="536" y="256" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#8B8297">0</text>
+    <text x="602" y="256" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297"> 0.0%</text>
     <circle cx="72" cy="276" r="4" fill="#72B7FF" opacity="1.0"/>
     <text x="86" y="280" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#F6F0FC">Planned</text>
     <rect x="206" y="271" width="250" height="8" rx="4" fill="#21182B"/>
-    <rect x="206" y="271" width="10" height="8" rx="4" fill="#72B7FF"/>
-    <text x="536" y="280" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#72B7FF">1</text>
-    <text x="602" y="280" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297"> 4.2%</text>
+    <rect x="206" y="271" width="31" height="8" rx="4" fill="#72B7FF"/>
+    <text x="536" y="280" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#72B7FF">3</text>
+    <text x="602" y="280" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">12.5%</text>
     <circle cx="72" cy="300" r="4" fill="#4C3268" opacity="1.0"/>
     <text x="86" y="304" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#F6F0FC">Idea</text>
     <rect x="206" y="295" width="250" height="8" rx="4" fill="#21182B"/>
-    <rect x="206" y="295" width="177" height="8" rx="4" fill="#4C3268"/>
-    <text x="536" y="304" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#F6F0FC">17</text>
-    <text x="602" y="304" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">70.8%</text>
+    <rect x="206" y="295" width="156" height="8" rx="4" fill="#4C3268"/>
+    <text x="536" y="304" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#F6F0FC">15</text>
+    <text x="602" y="304" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">62.5%</text>
     <circle cx="72" cy="324" r="4" fill="#FF5C72" opacity="0.45"/>
     <text x="86" y="328" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#8B8297">Archived</text>
     <rect x="206" y="319" width="250" height="8" rx="4" fill="#21182B"/>
@@ -95,24 +94,27 @@
   <text x="676" y="284" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#72B7FF" letter-spacing="1.2">UP NEXT (ACTIVE &amp; PLANNED)</text>
   <line x1="676" y1="292" x2="1208" y2="292" stroke="#2E2242" stroke-width="1"/>
     <text x="676" y="162" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#75D6A3">✓</text>
-    <text x="694" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Nysh</text>
-    <text x="1208" y="162" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">nysh · v0.3.4</text>
+    <text x="694" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">NyScope</text>
+    <text x="1208" y="162" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">nyscope · v0.2.0</text>
     <text x="676" y="184" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#75D6A3">✓</text>
-    <text x="694" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Nyrui</text>
-    <text x="1208" y="184" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">nyrui · v0.3.1</text>
+    <text x="694" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Nysh</text>
+    <text x="1208" y="184" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">nysh · v0.3.4</text>
     <text x="676" y="206" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#75D6A3">✓</text>
-    <text x="694" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Nyverune Corne</text>
-    <text x="1208" y="206" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">nyverune-corne · v1.2.0</text>
+    <text x="694" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Nyrui</text>
+    <text x="1208" y="206" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">nyrui · v0.3.1</text>
     <text x="676" y="228" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#75D6A3">✓</text>
-    <text x="694" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Nyverune Brand</text>
-    <text x="1208" y="228" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">brand</text>
+    <text x="694" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Nyverune Corne</text>
+    <text x="1208" y="228" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">nyverune-corne · v1.2.0</text>
     <text x="676" y="250" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#75D6A3">✓</text>
-    <text x="694" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Nyvim</text>
-    <text x="1208" y="250" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">nyvim</text>
+    <text x="694" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Nyverune Brand</text>
+    <text x="1208" y="250" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" fill="#8B8297">brand</text>
     <text x="676" y="308" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#FF5CB8">▸</text>
-    <text x="694" y="308" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">NyScope</text>
-    <text x="1208" y="308" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#C084FC">EXPERIMENTAL</text>
+    <text x="694" y="308" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Nyverune Theme — VS Code Theme</text>
+    <text x="1208" y="308" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#72B7FF">PLANNED</text>
     <text x="676" y="330" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#FF5CB8">▸</text>
-    <text x="694" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Nyverune Theme — VS Code Theme</text>
+    <text x="694" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Local Storage Designer</text>
     <text x="1208" y="330" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#72B7FF">PLANNED</text>
+    <text x="676" y="352" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="12" fill="#FF5CB8">▸</text>
+    <text x="694" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#F6F0FC">Nyverune Minecraft Toolkit</text>
+    <text x="1208" y="352" text-anchor="end" font-family="ui-monospace, 'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#72B7FF">PLANNED</text>
 </svg>
