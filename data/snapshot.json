@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-31T13:59:42Z",
+  "synced_at": "2027-01-01T00:48:56Z",
   "profile": {
     "login": "nyverune",
     "name": "Nyverune",
     "bio": "Independent systems engineering · Open source · Security research.",
-    "public_repos": 7,
+    "public_repos": 8,
     "followers": 0
   },
   "pipeline_project": {
@@ -439,6 +439,21 @@
   },
   "repos": [
     {
+      "name": "nyvim",
+      "full_name": "nyverune/nyvim",
+      "html_url": "https://github.com/nyverune/nyvim",
+      "description": "Fast, AI-native Neovim configuration built for the Nyverune ecosystem (agy, nyscope, nysh, lazygit).",
+      "language": "Lua",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "license": "MIT",
+      "pushed_at": "2027-01-01T00:47:28Z",
+      "archived": false,
+      "tags": [],
+      "latest_tag": null
+    },
+    {
       "name": "nyscope",
       "full_name": "nyverune/nyscope",
       "html_url": "https://github.com/nyverune/nyscope",
@@ -448,7 +463,7 @@
       "forks": 0,
       "open_issues": 0,
       "license": "MIT",
-      "pushed_at": "2026-12-31T04:51:25Z",
+      "pushed_at": "2027-01-01T00:45:32Z",
       "archived": false,
       "tags": [
         "v0.1.3",
@@ -468,7 +483,7 @@
       "forks": 0,
       "open_issues": 0,
       "license": "MIT",
-      "pushed_at": "2026-12-30T13:48:06Z",
+      "pushed_at": "2027-01-01T00:48:45Z",
       "archived": false,
       "tags": [],
       "latest_tag": null
@@ -483,7 +498,7 @@
       "forks": 0,
       "open_issues": 0,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-31T03:49:19Z",
+      "pushed_at": "2027-01-01T00:45:13Z",
       "archived": false,
       "tags": [
         "v0.3.1",
@@ -503,7 +518,7 @@
       "forks": 0,
       "open_issues": 0,
       "license": null,
-      "pushed_at": "2026-12-31T02:12:23Z",
+      "pushed_at": "2027-01-01T00:44:48Z",
       "archived": false,
       "tags": [],
       "latest_tag": null
@@ -518,7 +533,7 @@
       "forks": 0,
       "open_issues": 0,
       "license": "MIT",
-      "pushed_at": "2026-11-19T05:44:28Z",
+      "pushed_at": "2027-01-01T00:44:27Z",
       "archived": false,
       "tags": [],
       "latest_tag": null
@@ -533,7 +548,7 @@
       "forks": 0,
       "open_issues": 0,
       "license": null,
-      "pushed_at": "2026-12-27T17:46:18Z",
+      "pushed_at": "2027-01-01T00:47:13Z",
       "archived": false,
       "tags": [
         "v1.2.0",
@@ -554,7 +569,7 @@
       "forks": 0,
       "open_issues": 0,
       "license": "MIT",
-      "pushed_at": "2026-12-31T02:35:42Z",
+      "pushed_at": "2027-01-01T00:45:56Z",
       "archived": false,
       "tags": [
         "v0.3.4",
