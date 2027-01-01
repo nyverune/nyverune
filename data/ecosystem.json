@@ -2,7 +2,7 @@
   "username": "nyverune",
   "pipeline_project_number": 1,
   "velocity_project_number": 2,
-  "published_crates": ["nyrui", "nysh"],
+  "published_crates": ["nyrui", "nysh", "nyscope"],
   "project_links": {
     "Nysh": {
       "repo": "nyverune/nysh",
@@ -33,18 +33,18 @@
       "summary": "Official visual identity, 14 semantic color tokens, logos & guidelines."
     },
     "Nyverune Neovim Configuration": {
-      "repo": "nyverune/dotfiles",
-      "short_name": "Dotfiles & Neovim",
-      "category": "Desktop & Editor",
-      "stack": "Hyprland · QML · Lua",
-      "summary": "Minimalist Arch/Hyprland Wayland desktop, Quickshell & Neovim IDE."
+      "repo": "nyverune/nyvim",
+      "short_name": "Nyvim",
+      "category": "AI-Native Editor",
+      "stack": "Neovim · Lua · agy",
+      "summary": "Standalone AI-native Neovim distribution integrating Antigravity CLI, NyScope, Nysh, LazyGit, and Pywal."
     },
     "NyScope": {
-      "repo": null,
+      "repo": "nyverune/nyscope",
       "short_name": "NyScope",
       "category": "Developer Tool",
-      "stack": "Planned",
-      "summary": "Next-generation inspection & diagnostics tooling in the Nyverune ecosystem."
+      "stack": "Rust · Nyrui",
+      "summary": "Lightweight, configurable source code size & hotspot analyzer with Nyverune TUI and AI/CI-friendly CLI."
     },
     "Nyverune Theme — VS Code Theme": {
       "repo": null,
@@ -69,6 +69,20 @@
       "crate": "https://crates.io/crates/nysh",
       "summary": "Dual-interface SSH identity & Git repository manager for multi-account workflows. Flagship Nyrui reference app."
     },
+    "nyscope": {
+      "category": "Code Analysis",
+      "stack": "Rust · Nyrui",
+      "license": "MIT",
+      "crate": "https://crates.io/crates/nyscope",
+      "summary": "Lightweight, configurable source code size & hotspot analyzer with interactive TUI, CI gates, and token-efficient `--ai` digests."
+    },
+    "nyvim": {
+      "category": "AI-Native Editor",
+      "stack": "Neovim · Lua",
+      "license": "MIT",
+      "crate": null,
+      "summary": "Standalone AI-native Neovim distribution integrating Antigravity CLI (`agy`), `nyscope`, `nysh`, LazyGit, LSP & Pywal theming."
+    },
     "nyverune-corne": {
       "category": "Firmware & Hardware",
       "stack": "QMK · C · Python",
@@ -78,10 +92,10 @@
     },
     "dotfiles": {
       "category": "Desktop Environment",
-      "stack": "Hyprland · QML · Lua · Zsh",
+      "stack": "Hyprland · QML · Zsh",
       "license": "Open Source",
       "crate": null,
-      "summary": "GNU Stow-managed Arch Linux + Hyprland Wayland setup with Quickshell widgets, Neovim IDE, and dynamic Pywal theming."
+      "summary": "GNU Stow-managed Arch Linux + Hyprland Wayland setup with Quickshell widgets, dynamic Pywal theming, and automated `nyvim` deployment."
     },
     "brand": {
       "category": "Visual Identity",
