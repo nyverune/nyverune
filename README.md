@@ -46,7 +46,6 @@ Tracked publicly on [**Nyverune — Projects Pipeline**](https://github.com/user
 
 | Project | Stage | Category | Focus |
 | :--- | :---: | :--- | :--- |
-| **NyScope** | `Experimental` | Developer Tool | Next-generation inspection & diagnostics tooling in the Nyverune ecosystem. |
 | **Nyverune Theme — VS Code Theme** | `Planned` | Design System | Official Nyverune obsidian & neon-violet syntax theme for VS Code. |
 
 <details>
@@ -74,10 +73,11 @@ Every shipped repository is public, composable, and engineered for daily product
 | :--- | :--- | :--- | :---: | :--- |
 | [**`nyrui`**](https://github.com/nyverune/nyrui) ([crate](https://crates.io/crates/nyrui)) | TUI / CLI Framework | Rust (Edition 2024) | `v0.3.1` | Declarative, component-based TUI & dual-interface (TUI + CLI) framework with generational arena & fine-grained signals. |
 | [**`nysh`**](https://github.com/nyverune/nysh) ([crate](https://crates.io/crates/nysh)) | SSH & Git Tooling | Rust · Nyrui | `v0.3.4` | Dual-interface SSH identity & Git repository manager for multi-account workflows. Flagship Nyrui reference app. |
+| [**`nyscope`**](https://github.com/nyverune/nyscope) ([crate](https://crates.io/crates/nyscope)) | Code Analysis | Rust · Nyrui | `v0.1.3` | Lightweight, configurable source code size & hotspot analyzer with interactive TUI, CI gates, and token-efficient `--ai` digests. |
+| [**`nyvim`**](https://github.com/nyverune/nyvim) | AI-Native Editor | Neovim · Lua | `main` | Standalone AI-native Neovim distribution integrating Antigravity CLI (`agy`), `nyscope`, `nysh`, LazyGit, LSP & Pywal theming. |
+| [**`dotfiles`**](https://github.com/nyverune/dotfiles) | Desktop Environment | Hyprland · QML · Zsh | `main` | GNU Stow-managed Arch Linux + Hyprland Wayland setup with Quickshell widgets, dynamic Pywal theming, and automated `nyvim` deployment. |
 | [**`nyverune-corne`**](https://github.com/nyverune/nyverune-corne) | Firmware & Hardware | QMK · C · Python | `v1.2.0` | Custom 42-key Corne (crkbd) QMK firmware with 7 layers, Neovim LSP & Mouse layers, live WPM OLED, and generated SVG layouts. |
-| [**`dotfiles`**](https://github.com/nyverune/dotfiles) | Desktop Environment | Hyprland · QML · Lua · Zsh | `main` | GNU Stow-managed Arch Linux + Hyprland Wayland setup with Quickshell widgets, Neovim IDE, and dynamic Pywal theming. |
 | [**`brand`**](https://github.com/nyverune/brand) | Visual Identity | SVG · CSS · TOML · Lua | `main` | Canonical Diamond Rune emblem, 14 TrueColor & ANSI fallback tokens, badges, and UI component guidelines. |
-| [**`nyscope`**](https://github.com/nyverune/nyscope) | Open Source | Rust | `v0.1.3` | Open-source Nyverune project. |
 <!-- REPO_ECOSYSTEM:END -->
 
 ### How the Ecosystem Connects
@@ -86,9 +86,12 @@ Every shipped repository is public, composable, and engineered for daily product
   nyverune/brand          Canonical Diamond Rune, 14 TrueColor/ANSI tokens & UI rules
         │
         ├──▶ nyverune/nyrui           Declarative Rust TUI + headless CLI framework
-        │          └──▶ nyverune/nysh        Flagship SSH identity & Git manager
+        │          ├──▶ nyverune/nysh        SSH identity & Git repository manager
+        │          └──▶ nyverune/nyscope     Source code size, hotspot & --ai analyzer
         │
-        ├──▶ nyverune/dotfiles        Arch + Hyprland + Quickshell + Neovim IDE
+        ├──▶ nyverune/nyvim           AI-native Neovim distro (agy + nyscope + nysh + LazyGit)
+        │
+        ├──▶ nyverune/dotfiles        Arch + Hyprland + Quickshell + Pywal (deploys nyvim)
         │
         └──▶ nyverune/nyverune-corne  42-key QMK split keyboard firmware & OLED art
 ```
